@@ -31,7 +31,7 @@ export class CodeDyeMW {
       this.codeDye.matchHeaderKey &&
       request.headers[this.codeDye.matchHeaderKey]
     ) {
-      outputType = request.headers[this.codeDye.matchQueryKey];
+      outputType = request.headers[this.codeDye.matchHeaderKey];
     }
     if (!outputType) {
       return false;
